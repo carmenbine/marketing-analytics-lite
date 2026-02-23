@@ -1,10 +1,27 @@
 # Marketing Analytics Lite
 
-Reads a campaign CSV and outputs a clean markdown performance report.
+A lightweight Python tool for analyzing campaign performance data.
 
-## Run
-pip install -r requirements.txt
-python -m src.analyze --csv data/sample_campaigns.csv --out REPORT.md
+## What It Does
 
-## Tests
-python -m pytest
+- Calculates Conversion Rate (CVR)
+- Calculates Cost Per Acquisition (CPA)
+- Calculates Return on Ad Spend (ROAS)
+- Summarizes performance by channel
+- Identifies top campaigns
+
+## Why I Built This
+
+Marketing teams constantly evaluate campaign performance.
+This project demonstrates:
+
+- Data cleaning
+- Metric calculation
+- Basic aggregation logic
+- Structured reporting
+
+## Example Metrics
+
+- CVR = conversions / clicks  
+- CPA = spend / conversions  
+- ROAS = revenue / spend  
